@@ -7,6 +7,7 @@ This document outlines potential improvements to enhance the portfolio without o
 ## 🎯 Guiding Principles
 
 Before adding anything, ask:
+- [] **Replace all previous resumes with updated resume**
 - ✅ **Does this help visitors understand my value faster?**
 - ✅ **Does this make the site more scannable, not longer?**
 - ✅ **Can visitors ignore it if not interested?** (Progressive disclosure)
